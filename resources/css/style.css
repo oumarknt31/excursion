@@ -31,3 +31,9 @@ footer p {
   font-size: 21px;
   margin: 0;
 }
+
+img,
+video {
+  max-width: 100%;
+  height: auto;
+}
